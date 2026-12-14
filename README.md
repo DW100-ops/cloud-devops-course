@@ -26,3 +26,9 @@ Day 1: Cloud DevOps Fundamentals
 Day 2: Git and CI/CD
 Day 3: Containers and Infrastructure as Code
 Day 4: Intermediate DevOps and Platform
+
+## Day 1 Completed
+
+I successfully created my first GitHub repository
+and learned about AWS, Azure and Google Cloud.
+I also learned how commits and version history work.
